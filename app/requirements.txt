@@ -1,0 +1,6 @@
+PySide6-Essentials>=6.7,<7
+httpx[socks]>=0.27,<1
+beautifulsoup4>=4.12,<5
+soupsieve>=2.5,<3
+Pillow>=10,<13
+openpyxl>=3.1,<4
